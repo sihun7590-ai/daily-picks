@@ -1,0 +1,168 @@
+{
+ "rulesVersion": 3,
+ "generatedAt": "2026-11-30T20:27:28.959Z",
+ "kospi": {
+  "asOf": "2026-11-27",
+  "regimeUp": false,
+  "funnel": {
+   "illiquid": 580,
+   "trend": 197,
+   "stale": 28,
+   "no_trigger": 9,
+   "leg_broken": 7,
+   "no_leg": 5,
+   "history": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "012750",
+    "name": "에스원",
+    "id": "pullback_forming",
+    "trigger": 103900,
+    "stop": 99800
+   },
+   {
+    "code": "180640",
+    "name": "한진칼",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "192820",
+    "name": "코스맥스",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "089860",
+    "name": "롯데렌탈",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "068270",
+    "name": "셀트리온",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "002320",
+    "name": "한진",
+    "id": "pullback_weak",
+    "trigger": 22100,
+    "stop": 18900
+   },
+   {
+    "code": "272450",
+    "name": "진에어",
+    "id": "pullback_weak",
+    "trigger": 8100,
+    "stop": 7060
+   }
+  ]
+ },
+ "sp500": {
+  "asOf": "2026-11-27",
+  "regimeUp": true,
+  "funnel": {
+   "no_leg": 81,
+   "trend": 355,
+   "leg_broken": 20,
+   "no_trigger": 43,
+   "history": 3,
+   "stale": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "ZBH",
+    "name": "Zimmer Biomet",
+    "id": "pullback_forming",
+    "trigger": 110.77,
+    "stop": 104.99
+   },
+   {
+    "code": "COR",
+    "name": "Cencora",
+    "id": "pullback_forming",
+    "trigger": 356.92,
+    "stop": 348.79
+   },
+   {
+    "code": "ROP",
+    "name": "Roper Technologies",
+    "id": "pullback_forming",
+    "trigger": 487.68,
+    "stop": 474.54
+   },
+   {
+    "code": "ALLE",
+    "name": "Allegion",
+    "id": "pullback_forming",
+    "trigger": 193.71,
+    "stop": 187.11
+   },
+   {
+    "code": "MCK",
+    "name": "McKesson",
+    "id": "pullback_forming",
+    "trigger": 1088.14,
+    "stop": 1042.86
+   },
+   {
+    "code": "CAH",
+    "name": "Cardinal Health",
+    "id": "pullback_forming",
+    "trigger": 285.08,
+    "stop": 279.01
+   },
+   {
+    "code": "CPAY",
+    "name": "Corpay",
+    "id": "pullback_forming",
+    "trigger": 460.54,
+    "stop": 439.68
+   },
+   {
+    "code": "HAS",
+    "name": "Hasbro",
+    "id": "pullback_forming",
+    "trigger": 111.47,
+    "stop": 108.2
+   },
+   {
+    "code": "CVX",
+    "name": "Chevron Corporation",
+    "id": "pullback_forming",
+    "trigger": 214.92,
+    "stop": 207.19
+   },
+   {
+    "code": "HCA",
+    "name": "HCA Healthcare",
+    "id": "pullback_forming",
+    "trigger": 521.48,
+    "stop": 459.3
+   },
+   {
+    "code": "NDAQ",
+    "name": "Nasdaq, Inc.",
+    "id": "pullback_forming",
+    "trigger": 111.45,
+    "stop": 102.61
+   },
+   {
+    "code": "REGN",
+    "name": "Regeneron Pharmaceuticals",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   }
+  ]
+ }
+}
