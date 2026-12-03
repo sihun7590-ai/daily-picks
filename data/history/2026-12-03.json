@@ -1,0 +1,209 @@
+{
+ "rulesVersion": 3,
+ "generatedAt": "2026-12-03T09:18:58.096Z",
+ "kospi": {
+  "asOf": "2026-12-03",
+  "regimeUp": false,
+  "funnel": {
+   "illiquid": 577,
+   "trend": 195,
+   "no_trigger": 11,
+   "stale": 26,
+   "no_leg": 9,
+   "leg_broken": 7,
+   "history": 1,
+   "risk": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "294870",
+    "name": "IPARK현대산업개발",
+    "id": "pullback_forming",
+    "trigger": 24750,
+    "stop": 23350
+   },
+   {
+    "code": "012750",
+    "name": "에스원",
+    "id": "pullback_forming",
+    "trigger": 106300,
+    "stop": 101500
+   },
+   {
+    "code": "089860",
+    "name": "롯데렌탈",
+    "id": "pullback_forming",
+    "trigger": 58900,
+    "stop": 57500
+   },
+   {
+    "code": "003490",
+    "name": "대한항공",
+    "id": "pullback_forming",
+    "trigger": 32100,
+    "stop": 30100
+   },
+   {
+    "code": "180640",
+    "name": "한진칼",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "002320",
+    "name": "한진",
+    "id": "pullback_weak",
+    "trigger": 22350,
+    "stop": 20850
+   },
+   {
+    "code": "272450",
+    "name": "진에어",
+    "id": "pullback_weak",
+    "trigger": 8220,
+    "stop": 7060
+   },
+   {
+    "code": "000500",
+    "name": "가온전선",
+    "id": "pullback_weak",
+    "trigger": 285000,
+    "stop": 244500
+   },
+   {
+    "code": "068270",
+    "name": "셀트리온",
+    "id": "pullback_weak",
+    "trigger": 226000,
+    "stop": 215500
+   },
+   {
+    "code": "089590",
+    "name": "제주항공",
+    "id": "pullback_weak",
+    "trigger": 8520,
+    "stop": 7570
+   },
+   {
+    "code": "192820",
+    "name": "코스맥스",
+    "id": "pullback_weak",
+    "trigger": 339000,
+    "stop": 306000
+   }
+  ]
+ },
+ "sp500": {
+  "asOf": "2026-12-02",
+  "regimeUp": true,
+  "funnel": {
+   "no_leg": 95,
+   "no_trigger": 47,
+   "trend": 334,
+   "leg_broken": 22,
+   "pass": 1,
+   "history": 2,
+   "stale": 1
+  },
+  "signals": [
+   {
+    "code": "CPAY",
+    "name": "Corpay",
+    "setup": "pullback_breakout",
+    "entry": 462.97,
+    "stop": 439.68,
+    "target": 618.68,
+    "score": 63,
+    "held": false
+   }
+  ],
+  "watch": [
+   {
+    "code": "ROP",
+    "name": "Roper Technologies",
+    "id": "pullback_forming",
+    "trigger": 492.01,
+    "stop": 474.54
+   },
+   {
+    "code": "ALLE",
+    "name": "Allegion",
+    "id": "pullback_forming",
+    "trigger": 193.71,
+    "stop": 187.11
+   },
+   {
+    "code": "ZBH",
+    "name": "Zimmer Biomet",
+    "id": "pullback_forming",
+    "trigger": 111.2,
+    "stop": 104.67
+   },
+   {
+    "code": "FTV",
+    "name": "Fortive",
+    "id": "pullback_forming",
+    "trigger": 68.36,
+    "stop": 65.76
+   },
+   {
+    "code": "MCK",
+    "name": "McKesson",
+    "id": "pullback_forming",
+    "trigger": 1083.68,
+    "stop": 1040.67
+   },
+   {
+    "code": "SWK",
+    "name": "Stanley Black & Decker",
+    "id": "pullback_weak",
+    "trigger": 112.95,
+    "stop": 108.65
+   },
+   {
+    "code": "DLTR",
+    "name": "Dollar Tree",
+    "id": "pullback_weak",
+    "trigger": 149.52,
+    "stop": 141.52
+   },
+   {
+    "code": "MMM",
+    "name": "3M",
+    "id": "pullback_weak",
+    "trigger": 193.08,
+    "stop": 186.22
+   },
+   {
+    "code": "NDAQ",
+    "name": "Nasdaq, Inc.",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "COR",
+    "name": "Cencora",
+    "id": "pullback_weak",
+    "trigger": 356.92,
+    "stop": 342.46
+   },
+   {
+    "code": "DIS",
+    "name": "Walt Disney Company (The)",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "HLT",
+    "name": "Hilton Worldwide",
+    "id": "pullback_weak",
+    "trigger": 374.62,
+    "stop": 365.76
+   }
+  ]
+ }
+}
