@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:16:39.159Z",
+ "updatedAt": "2026-12-07T20:56:48.983Z",
  "kospi": [
   {
    "symbol": "000020.KS",
@@ -15660,12 +15660,6 @@
    "sector": "Utilities"
   },
   {
-   "symbol": "AES",
-   "code": "AES",
-   "name": "AES Corporation",
-   "sector": "Utilities"
-  },
-  {
    "symbol": "AFL",
    "code": "AFL",
    "name": "Aflac",
@@ -17916,6 +17910,12 @@
    "sector": "Financials"
   },
   {
+   "symbol": "RKT",
+   "code": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials"
+  },
+  {
    "symbol": "RL",
    "code": "RL",
    "name": "Ralph Lauren Corporation",
@@ -18016,6 +18016,12 @@
    "code": "SMCI",
    "name": "Supermicro",
    "sector": "Information Technology"
+  },
+  {
+   "symbol": "SN",
+   "code": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary"
   },
   {
    "symbol": "SNA",
@@ -18148,12 +18154,6 @@
    "code": "TDY",
    "name": "Teledyne Technologies",
    "sector": "Information Technology"
-  },
-  {
-   "symbol": "TECH",
-   "code": "TECH",
-   "name": "Bio-Techne",
-   "sector": "Health Care"
   },
   {
    "symbol": "TEL",
