@@ -1,0 +1,194 @@
+{
+ "rulesVersion": 3,
+ "generatedAt": "2026-12-08T19:40:50.940Z",
+ "kospi": {
+  "asOf": "2026-12-07",
+  "regimeUp": false,
+  "funnel": {
+   "illiquid": 576,
+   "trend": 193,
+   "no_trigger": 12,
+   "no_leg": 10,
+   "stale": 27,
+   "leg_broken": 6,
+   "pass": 1,
+   "risk": 2
+  },
+  "signals": [
+   {
+    "code": "012750",
+    "name": "에스원",
+    "setup": "second_base",
+    "entry": 109800,
+    "stop": 102500,
+    "target": 127600,
+    "score": 61,
+    "held": true
+   }
+  ],
+  "watch": [
+   {
+    "code": "089860",
+    "name": "롯데렌탈",
+    "id": "pullback_forming",
+    "trigger": 58900,
+    "stop": 57500
+   },
+   {
+    "code": "272450",
+    "name": "진에어",
+    "id": "pullback_forming",
+    "trigger": 8600,
+    "stop": 7580
+   },
+   {
+    "code": "002320",
+    "name": "한진",
+    "id": "pullback_forming",
+    "trigger": 22350,
+    "stop": 20850
+   },
+   {
+    "code": "003490",
+    "name": "대한항공",
+    "id": "pullback_forming",
+    "trigger": 32400,
+    "stop": 30100
+   },
+   {
+    "code": "012030",
+    "name": "DB",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "029460",
+    "name": "케이씨",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "068270",
+    "name": "셀트리온",
+    "id": "pullback_weak",
+    "trigger": 221500,
+    "stop": 215500
+   },
+   {
+    "code": "294870",
+    "name": "IPARK현대산업개발",
+    "id": "pullback_weak",
+    "trigger": 25950,
+    "stop": 22550
+   },
+   {
+    "code": "000500",
+    "name": "가온전선",
+    "id": "pullback_weak",
+    "trigger": 282000,
+    "stop": 247000
+   }
+  ]
+ },
+ "sp500": {
+  "asOf": "2026-12-07",
+  "regimeUp": true,
+  "funnel": {
+   "no_leg": 101,
+   "no_trigger": 47,
+   "trend": 332,
+   "leg_broken": 20,
+   "risk": 1,
+   "history": 2
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "ZBH",
+    "name": "Zimmer Biomet",
+    "id": "pullback_forming",
+    "trigger": 110.99,
+    "stop": 106.9
+   },
+   {
+    "code": "COR",
+    "name": "Cencora",
+    "id": "pullback_forming",
+    "trigger": 363.37,
+    "stop": 354.24
+   },
+   {
+    "code": "ROP",
+    "name": "Roper Technologies",
+    "id": "pullback_forming",
+    "trigger": 505,
+    "stop": 488.26
+   },
+   {
+    "code": "MCK",
+    "name": "McKesson",
+    "id": "pullback_forming",
+    "trigger": 1085.8,
+    "stop": 1064.14
+   },
+   {
+    "code": "CPAY",
+    "name": "Corpay",
+    "id": "pullback_forming",
+    "trigger": 473.59,
+    "stop": 463.17
+   },
+   {
+    "code": "FTV",
+    "name": "Fortive",
+    "id": "pullback_forming",
+    "trigger": 68.88,
+    "stop": 66.53
+   },
+   {
+    "code": "REGN",
+    "name": "Regeneron Pharmaceuticals",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "BIIB",
+    "name": "Biogen",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "WAT",
+    "name": "Waters Corporation",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "MAS",
+    "name": "Masco",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "AMGN",
+    "name": "Amgen",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "CDW",
+    "name": "CDW Corporation",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   }
+  ]
+ }
+}
