@@ -1,0 +1,181 @@
+{
+ "rulesVersion": 3,
+ "generatedAt": "2026-12-16T18:13:24.293Z",
+ "kospi": {
+  "asOf": "2026-12-15",
+  "regimeUp": false,
+  "funnel": {
+   "illiquid": 567,
+   "no_leg": 11,
+   "trend": 197,
+   "stale": 26,
+   "no_trigger": 12,
+   "leg_broken": 13,
+   "history": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "294870",
+    "name": "IPARK현대산업개발",
+    "id": "pullback_forming",
+    "trigger": 25500,
+    "stop": 24000
+   },
+   {
+    "code": "002320",
+    "name": "한진",
+    "id": "pullback_forming",
+    "trigger": 21500,
+    "stop": 19810
+   },
+   {
+    "code": "192820",
+    "name": "코스맥스",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "272450",
+    "name": "진에어",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "089590",
+    "name": "제주항공",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "003490",
+    "name": "대한항공",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "089860",
+    "name": "롯데렌탈",
+    "id": "pullback_weak",
+    "trigger": 58700,
+    "stop": 58200
+   },
+   {
+    "code": "029460",
+    "name": "케이씨",
+    "id": "pullback_weak",
+    "trigger": 57500,
+    "stop": 52500
+   },
+   {
+    "code": "068270",
+    "name": "셀트리온",
+    "id": "pullback_weak",
+    "trigger": 227500,
+    "stop": 210500
+   }
+  ]
+ },
+ "sp500": {
+  "asOf": "2026-12-15",
+  "regimeUp": false,
+  "funnel": {
+   "no_leg": 79,
+   "trend": 371,
+   "no_trigger": 40,
+   "leg_broken": 11,
+   "history": 2
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "ZBH",
+    "name": "Zimmer Biomet",
+    "id": "pullback_forming",
+    "trigger": 108.86,
+    "stop": 104.17
+   },
+   {
+    "code": "TSN",
+    "name": "Tyson Foods",
+    "id": "pullback_forming",
+    "trigger": 64.48,
+    "stop": 61.79
+   },
+   {
+    "code": "MCK",
+    "name": "McKesson",
+    "id": "pullback_forming",
+    "trigger": 1076.51,
+    "stop": 1043.31
+   },
+   {
+    "code": "FTV",
+    "name": "Fortive",
+    "id": "pullback_forming",
+    "trigger": 68.94,
+    "stop": 61.7
+   },
+   {
+    "code": "BIIB",
+    "name": "Biogen",
+    "id": "pullback_weak",
+    "trigger": 307.69,
+    "stop": 292.06
+   },
+   {
+    "code": "DLTR",
+    "name": "Dollar Tree",
+    "id": "pullback_weak",
+    "trigger": 150.67,
+    "stop": 142.3
+   },
+   {
+    "code": "PG",
+    "name": "Procter & Gamble",
+    "id": "pullback_weak",
+    "trigger": 175.27,
+    "stop": 171.47
+   },
+   {
+    "code": "MRNA",
+    "name": "Moderna",
+    "id": "pullback_weak",
+    "trigger": 238.7,
+    "stop": 218.11
+   },
+   {
+    "code": "REGN",
+    "name": "Regeneron Pharmaceuticals",
+    "id": "pullback_weak",
+    "trigger": 1048.42,
+    "stop": 1009.23
+   },
+   {
+    "code": "CPAY",
+    "name": "Corpay",
+    "id": "pullback_weak",
+    "trigger": 440.95,
+    "stop": 428.2
+   },
+   {
+    "code": "TRV",
+    "name": "Travelers Companies (The)",
+    "id": "pullback_weak",
+    "trigger": 380.75,
+    "stop": 372.4
+   },
+   {
+    "code": "MSCI",
+    "name": "MSCI",
+    "id": "pullback_weak",
+    "trigger": 645.83,
+    "stop": 625.49
+   }
+  ]
+ }
+}
