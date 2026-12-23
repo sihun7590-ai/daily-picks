@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:13:33.089Z",
+ "updatedAt": "2026-12-23T15:03:33.997Z",
  "kospi": [
   {
    "symbol": "000020.KS",
@@ -15834,12 +15834,6 @@
    "sector": "Consumer Discretionary"
   },
   {
-   "symbol": "ARE",
-   "code": "ARE",
-   "name": "Alexandria Real Estate Equities",
-   "sector": "Real Estate"
-  },
-  {
    "symbol": "ARES",
    "code": "ARES",
    "name": "Ares Management",
@@ -17286,6 +17280,12 @@
    "sector": "Industrials"
   },
   {
+   "symbol": "LNG",
+   "code": "LNG",
+   "name": "Cheniere Energy",
+   "sector": "Energy"
+  },
+  {
    "symbol": "LNT",
    "code": "LNT",
    "name": "Alliant Energy",
@@ -17440,12 +17440,6 @@
    "code": "MO",
    "name": "Altria",
    "sector": "Consumer Staples"
-  },
-  {
-   "symbol": "MOS",
-   "code": "MOS",
-   "name": "Mosaic Company (The)",
-   "sector": "Materials"
   },
   {
    "symbol": "MPC",
@@ -17943,6 +17937,12 @@
    "symbol": "RMD",
    "code": "RMD",
    "name": "ResMed",
+   "sector": "Health Care"
+  },
+  {
+   "symbol": "ROIV",
+   "code": "ROIV",
+   "name": "Roivant Sciences",
    "sector": "Health Care"
   },
   {

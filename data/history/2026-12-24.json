@@ -1,0 +1,168 @@
+{
+ "rulesVersion": 3,
+ "generatedAt": "2026-12-23T15:03:44.266Z",
+ "kospi": {
+  "asOf": "2026-12-22",
+  "regimeUp": true,
+  "funnel": {
+   "illiquid": 565,
+   "no_leg": 11,
+   "trend": 199,
+   "stale": 25,
+   "leg_broken": 16,
+   "no_trigger": 10,
+   "history": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "089860",
+    "name": "롯데렌탈",
+    "id": "pullback_forming",
+    "trigger": 58700,
+    "stop": 58200
+   },
+   {
+    "code": "011200",
+    "name": "HMM",
+    "id": "pullback_forming",
+    "trigger": 23850,
+    "stop": 22850
+   },
+   {
+    "code": "030210",
+    "name": "다올투자증권",
+    "id": "pullback_forming",
+    "trigger": 4325,
+    "stop": 3820
+   },
+   {
+    "code": "028050",
+    "name": "삼성E&A",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "294870",
+    "name": "IPARK현대산업개발",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "192820",
+    "name": "코스맥스",
+    "id": "pullback_weak",
+    "trigger": 361000,
+    "stop": 337000
+   },
+   {
+    "code": "068270",
+    "name": "셀트리온",
+    "id": "pullback_weak",
+    "trigger": 217000,
+    "stop": 205000
+   }
+  ]
+ },
+ "sp500": {
+  "asOf": "2026-12-21",
+  "regimeUp": true,
+  "funnel": {
+   "no_leg": 95,
+   "no_trigger": 42,
+   "trend": 339,
+   "leg_broken": 25,
+   "stale": 1,
+   "history": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "MMM",
+    "name": "3M",
+    "id": "pullback_forming",
+    "trigger": 187.82,
+    "stop": 182.06
+   },
+   {
+    "code": "ZBH",
+    "name": "Zimmer Biomet",
+    "id": "pullback_forming",
+    "trigger": 105.77,
+    "stop": 101.89
+   },
+   {
+    "code": "BIIB",
+    "name": "Biogen",
+    "id": "pullback_forming",
+    "trigger": 307.69,
+    "stop": 288.32
+   },
+   {
+    "code": "BDX",
+    "name": "Becton Dickinson",
+    "id": "pullback_forming",
+    "trigger": 210.63,
+    "stop": 205.74
+   },
+   {
+    "code": "MCK",
+    "name": "McKesson",
+    "id": "pullback_forming",
+    "trigger": 1077.65,
+    "stop": 1044.02
+   },
+   {
+    "code": "TSN",
+    "name": "Tyson Foods",
+    "id": "pullback_forming",
+    "trigger": 63.82,
+    "stop": 61.96
+   },
+   {
+    "code": "MSCI",
+    "name": "MSCI",
+    "id": "pullback_forming",
+    "trigger": 643.57,
+    "stop": 619.54
+   },
+   {
+    "code": "OKTA",
+    "name": "Okta, Inc.",
+    "id": "pullback_forming",
+    "trigger": 230.37,
+    "stop": 209.55
+   },
+   {
+    "code": "CDW",
+    "name": "CDW Corporation",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "DLTR",
+    "name": "Dollar Tree",
+    "id": "pullback_weak",
+    "trigger": 152.04,
+    "stop": 143.68
+   },
+   {
+    "code": "IDXX",
+    "name": "Idexx Laboratories",
+    "id": "pullback_weak",
+    "trigger": 721.79,
+    "stop": 702.52
+   },
+   {
+    "code": "NDAQ",
+    "name": "Nasdaq, Inc.",
+    "id": "pullback_weak",
+    "trigger": 113.61,
+    "stop": 110.63
+   }
+  ]
+ }
+}
