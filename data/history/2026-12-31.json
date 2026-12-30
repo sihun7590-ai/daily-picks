@@ -1,0 +1,202 @@
+{
+ "rulesVersion": 3,
+ "generatedAt": "2026-12-30T15:30:59.063Z",
+ "kospi": {
+  "asOf": "2026-12-29",
+  "regimeUp": true,
+  "funnel": {
+   "illiquid": 568,
+   "no_leg": 9,
+   "trend": 197,
+   "stale": 24,
+   "no_trigger": 12,
+   "history": 1,
+   "leg_broken": 16
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "089860",
+    "name": "롯데렌탈",
+    "id": "pullback_forming",
+    "trigger": 58600,
+    "stop": 58200
+   },
+   {
+    "code": "294870",
+    "name": "IPARK현대산업개발",
+    "id": "pullback_forming",
+    "trigger": 27650,
+    "stop": 26450
+   },
+   {
+    "code": "006120",
+    "name": "SK디스커버리",
+    "id": "pullback_forming",
+    "trigger": 78500,
+    "stop": 75300
+   },
+   {
+    "code": "011200",
+    "name": "HMM",
+    "id": "pullback_forming",
+    "trigger": 24150,
+    "stop": 22850
+   },
+   {
+    "code": "008930",
+    "name": "한미사이언스",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "004100",
+    "name": "태양금속공업",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "000700",
+    "name": "유수홀딩스",
+    "id": "rising",
+    "trigger": null,
+    "stop": null
+   },
+   {
+    "code": "028050",
+    "name": "삼성E&A",
+    "id": "pullback_weak",
+    "trigger": 73300,
+    "stop": 68600
+   },
+   {
+    "code": "192820",
+    "name": "코스맥스",
+    "id": "pullback_weak",
+    "trigger": 351000,
+    "stop": 323000
+   },
+   {
+    "code": "068270",
+    "name": "셀트리온",
+    "id": "pullback_weak",
+    "trigger": 227500,
+    "stop": 205000
+   },
+   {
+    "code": "089590",
+    "name": "제주항공",
+    "id": "pullback_weak",
+    "trigger": 10350,
+    "stop": 9230
+   },
+   {
+    "code": "181710",
+    "name": "NHN",
+    "id": "pullback_weak",
+    "trigger": 79900,
+    "stop": 72300
+   }
+  ]
+ },
+ "sp500": {
+  "asOf": "2026-12-29",
+  "regimeUp": true,
+  "funnel": {
+   "no_leg": 127,
+   "no_trigger": 45,
+   "trend": 300,
+   "leg_broken": 30,
+   "history": 1
+  },
+  "signals": [],
+  "watch": [
+   {
+    "code": "BIIB",
+    "name": "Biogen",
+    "id": "pullback_forming",
+    "trigger": 306.46,
+    "stop": 294.08
+   },
+   {
+    "code": "MMM",
+    "name": "3M",
+    "id": "pullback_forming",
+    "trigger": 191.03,
+    "stop": 184.24
+   },
+   {
+    "code": "ZBH",
+    "name": "Zimmer Biomet",
+    "id": "pullback_forming",
+    "trigger": 107.23,
+    "stop": 103.35
+   },
+   {
+    "code": "DIS",
+    "name": "Walt Disney Company (The)",
+    "id": "pullback_forming",
+    "trigger": 136.02,
+    "stop": 134.84
+   },
+   {
+    "code": "TSN",
+    "name": "Tyson Foods",
+    "id": "pullback_forming",
+    "trigger": 64.67,
+    "stop": 63.03
+   },
+   {
+    "code": "MCK",
+    "name": "McKesson",
+    "id": "pullback_forming",
+    "trigger": 1109.77,
+    "stop": 1082.63
+   },
+   {
+    "code": "BDX",
+    "name": "Becton Dickinson",
+    "id": "pullback_forming",
+    "trigger": 214.46,
+    "stop": 207.34
+   },
+   {
+    "code": "ALLE",
+    "name": "Allegion",
+    "id": "pullback_forming",
+    "trigger": 183.75,
+    "stop": 179.6
+   },
+   {
+    "code": "BALL",
+    "name": "Ball Corporation",
+    "id": "pullback_forming",
+    "trigger": 65.78,
+    "stop": 63.9
+   },
+   {
+    "code": "MSCI",
+    "name": "MSCI",
+    "id": "pullback_forming",
+    "trigger": 657.17,
+    "stop": 636.97
+   },
+   {
+    "code": "FTV",
+    "name": "Fortive",
+    "id": "pullback_forming",
+    "trigger": 65.28,
+    "stop": 63.71
+   },
+   {
+    "code": "LH",
+    "name": "Labcorp",
+    "id": "pullback_forming",
+    "trigger": 386.57,
+    "stop": 376.61
+   }
+  ]
+ }
+}
